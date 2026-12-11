@@ -16,6 +16,5 @@ def data_types():
 
 if __name__ == '__main__':
 
-    data_types()print("first change")
-print("sec change")
-print("third change")
+    data_types()
+

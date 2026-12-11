@@ -21,7 +21,7 @@ def value(company: str):
     if company not in COMPANIES: 
         sys.stdout.write("Unknown company\n")
         return
-    sys.stdout.write(f'{STOCKS[COMPANIES[company]]}\n')
+    sys.stdout.write(f'{STOCKS[COMPANIES[company]]}')
 
 if __name__ == "__main__":
     value(sys.stdin.readline().strip())

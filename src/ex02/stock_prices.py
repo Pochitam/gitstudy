@@ -19,9 +19,9 @@ def value(company: str):
     company = company.capitalize()
     if len(company.split())>1 or not company: return 
     if company not in COMPANIES: 
-        sys.stdout.write("Unknown company\n")
+        sys.stdout.write("Unknown company")
         return
-    sys.stdout.write(f'{STOCKS[COMPANIES[company]]}\n')
+    sys.stdout.write(f'{STOCKS[COMPANIES[company]]}')
 
 if __name__ == "__main__":
     value(sys.stdin.readline().strip())

@@ -10,7 +10,7 @@ def data_types():
         type(tpl).__name__,
         type(st).__name__,
         ]
-    print("[" + ", ".join(types) + "]")
+    print("!!!!!" + ", ".join(types) + "]")
 
 
 

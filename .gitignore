@@ -1,0 +1,39 @@
+
+# Зависимости
+node_modules/
+venv/
+.venv/
+vendor/
+
+# Результаты сборки
+build/
+dist/
+target/
+*.o
+*.class
+*.pyc
+__pycache__/
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.swp
+
+# Секреты и локальные настройки
+.env
+secret.env
+*.key
+config.local.*
+
+# IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Тесты и кэш
+coverage/
+.pytest_cache/
+
+# Исключение из правила
+!important.log

@@ -19,7 +19,7 @@ def ticker_symbols(ticker):
     ticker = ticker.upper()
     if len(ticker.split())>1 or not ticker: return 
     if ticker not in STOCKS: 
-        sys.stdout.write("Unknown ticker\n")
+        sys.stdout.write("i dont konw this ticker\n")
         return
     sys.stdout.write(f'{[key for key, val in COMPANIES.items() if val==ticker][0]} {STOCKS[ticker]}\n')
 

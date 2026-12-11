@@ -27,8 +27,9 @@ def to_dictionary():
             dct[n] = [country]
         else: dct[n].append(country)
     for key, value in dct.items():
-        for i in range(len(value)):
-            print(f"'{key}' : '{value[i]}'")
+        for konw in range(len(value)):
+            print(f"'{key}' : '{value[k]}'")
+            print("some changes")
 
 if __name__ == "__main__":
     to_dictionary()

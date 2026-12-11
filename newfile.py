@@ -1,2 +1,2 @@
 #change
-\nprint(42)
+print(42)
